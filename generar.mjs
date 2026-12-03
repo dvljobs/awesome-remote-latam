@@ -26,7 +26,9 @@ const paises = (cs) => {
   return cs.length > 3 ? `${n.join(", ")} +${cs.length - 3}` : n.join(", ") || "—";
 };
 
-const remotas = datos.empresas.filter((e) => e.remotas > 0);
+const remotas = datos.empresas
+  .filter((e) => e.remotas > 0)
+  .sort((a, b) => b.remotas - a.remotas || a.nombre.localeCompare(b.nombre, "es"));
 const fecha = datos.corte.slice(0, 10);
 const totalVac = remotas.reduce((s, e) => s + e.remotas, 0);
 
