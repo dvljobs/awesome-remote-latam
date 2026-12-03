@@ -20,8 +20,9 @@ jobs:
       - run: node generar.mjs
       - name: Commit si cambió
         run: |
-          git diff --quiet README.md && exit 0
+          git add README.md
+          git diff --cached --quiet && exit 0
           git config user.name "dvljobs-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -am "Actualiza lista ($(date -u +%F))"
+          git commit -m "Actualiza lista ($(date -u +%F))"
           git push
