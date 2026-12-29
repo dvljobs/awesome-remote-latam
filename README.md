@@ -1,6 +1,6 @@
 # Empresas tech que contratan remoto en LATAM
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Vacantes tech actualizadas](https://jobs.dvljobs.com/badge.svg)](https://dvljobs.com/?utm_source=github&utm_medium=badge)
 
 Lista de empresas con **vacantes tech remotas abiertas hoy** para Latinoamérica, armada a partir de
 portales de empleo y páginas de empleo de las empresas (Himalayas, Jobicy, Get on Board, Greenhouse, Lever, Ashby y otros).
